@@ -1,19 +1,5 @@
-# TrailKeeper PWA
+TrailKeeper PWA
 
-Upload the **contents** of this folder to the root of the `yekou3/TrailKeeper` GitHub repository. Enable Settings > Pages > Deploy from a branch > main > /(root). Visit https://yekou3.github.io/TrailKeeper/ .
+Upload index.html, webbridge.js, manifest.webmanifest, icon.svg, sw.js to the ROOT of GitHub repository yekou3/TrailKeeper. Settings > Pages > main branch > /(root). Visit https://yekou3.github.io/TrailKeeper/ .
 
-## Features
-- Import multiple GPX files or select a folder (folder picker works best in Chromium browsers).
-- Display routes, select routes, distance and elevation profile.
-- GPS current location with permission. No background GPS recording.
-- Export selected GPX files using browser downloads.
-- Remember selected route paths and dark mode using localStorage, but **not GPX file contents**. Re-select files after reload.
-- No backend database and no uploaded personal GPX data.
-
-## Limitations
-- Browser cannot silently reopen local folders or overwrite source files on every platform.
-- MBTiles import/offline tile rendering from the Android SQLite implementation is **not implemented**. Online OpenStreetMap tiles require network access.
-- App shell caching works after first visit; Leaflet CDN and map tiles are not guaranteed offline.
-- GPX parser handles trkpt/rtept/wpt but mixed track/route/waypoint documents may connect unrelated points; use separate GPX files for each route.
-- Folder selection support varies by browser; use GPX files picker on iOS.
-- GitHub Pages is public. GPX files selected locally are not uploaded.
+Keep 2026.mbtiles on your own device. In the web app press 2026.mbtiles and choose the file. Do NOT upload it to GitHub. File loads into memory and may be too large for mobile browsers. Re-select after reload. The first visit requires internet for Leaflet and sql.js; full cold-start offline is not supported. Standard raster tiles MBTiles with tiles table are supported; vector MBTiles are not. No background GPS recording. GPX files are imported locally. No server database.
